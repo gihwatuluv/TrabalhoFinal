@@ -1,15 +1,14 @@
 <?php
-require_once "verifica.php";
+require_once "../funcionario/verifica.php";
 ?>
-
 
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
-    <title></title>
-     <link rel="stylesheet" href="../estilo.css">
+    <title>Pesquisar clientes</title>
+    <link rel="stylesheet" href="../estilo.css">
 </head>
 
 <body>
@@ -24,7 +23,7 @@ require_once "verifica.php";
 
     </form>
 
-    <div>
+    <div class="clientes">
         <?php
         if (isset($_POST['nome'])) {
 
@@ -58,15 +57,15 @@ require_once "verifica.php";
                     $email = $cliente['email'];
                     $foto = $cliente['foto'];
 
-                    echo "<div>";
+                    echo "<div class='cliente'>";
 
                     echo "<img src='../fotos_cliente/$foto'>";
                     echo "<br>";
                     echo $idcliente;
                     echo "<br>";
-                    echo $nome;
+                    echo "Nome: " . $nome;
                     echo "<br>";
-                    echo $email;
+                    echo "Email: " . $email;
 
                     echo "</div>";
                 }
@@ -74,6 +73,10 @@ require_once "verifica.php";
         }
         ?>
     </div>
+
+    <a href="../funcionario/principal_funcionario.php" class="botao_voltar">
+        Voltar
+    </a>
 
 </body>
 

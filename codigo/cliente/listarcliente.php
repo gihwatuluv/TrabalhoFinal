@@ -6,26 +6,10 @@ require_once "../funcionario/verifica.php";
 <html lang="pt-br">
 
 <head>
-     <link rel="stylesheet" href="../estilo.css">
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lista de clientes</title>
-
-    <!-- <style>
-        div {
-            border-style: solid;
-        }
-
-        .clientes {
-            border-color: blue;
-            padding: 10px;
-        }
-
-        .cliente {
-            border-color: red;
-            padding: 10px;
-            margin: 10px;
-        }
-    </style> -->
+    <link rel="stylesheet" href="../estilo.css">
 </head>
 
 <body>
@@ -35,7 +19,7 @@ require_once "../funcionario/verifica.php";
         <?php
         require_once "../conexao.php";
 
-        $sql = "SELECT idcliente, nome, email
+        $sql = "SELECT idcliente, nome, email, foto
                 FROM cliente;";
 
         $comando = mysqli_prepare($conexao, $sql);
@@ -46,8 +30,12 @@ require_once "../funcionario/verifica.php";
             $idcliente = $cliente['idcliente'];
             $nome = $cliente['nome'];
             $email = $cliente['email'];
+            $foto = $cliente['foto'];
 
             echo "<div class='cliente'>";
+
+            echo "<img src='../fotos_cliente/$foto'>";
+            echo "<br>";
 
             echo $idcliente;
             echo "<br>";
@@ -58,12 +46,16 @@ require_once "../funcionario/verifica.php";
             echo "Email: " . htmlspecialchars($email);
             echo "<br><br>";
 
-            echo "<a href='editar.php?idcliente=$idcliente'>Editar cliente</a>";
+            echo "<a href='editar.php?idcliente=$idcliente' class='botao_voltar'>Editar cliente</a>";
 
             echo "</div>";
         }
         ?>
     </div>
+
+    <a href="../funcionario/principal_funcionario.php" class="botao_voltar">
+        Voltar
+    </a>
 
 </body>
 </html>
