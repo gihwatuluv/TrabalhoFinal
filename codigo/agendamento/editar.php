@@ -107,11 +107,11 @@ while ($linha = mysqli_fetch_array($resultado)) {
 
         <br><br>
 
-        <input type="submit" value="Salvar alterações">
+        <input type="submit" value="Salvar alterações" class="botao_logar">
 
     </form>
 
-    <a href="listaragendamentos.php">Início</a>
+    <a href="listaragendamentos.php" class="botao_voltar">Início</a>
 
 </body>
 </html>

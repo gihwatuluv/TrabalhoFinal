@@ -9,7 +9,7 @@ require_once "../funcionario/verifica.php";
     <meta charset="UTF-8">
     <title>Lista de agendamentos</title>
 
-    <style>
+    <!-- <style>
         div {
             border-style: solid;
         }
@@ -24,7 +24,7 @@ require_once "../funcionario/verifica.php";
             padding: 10px;
             margin: 10px;
         }
-    </style>
+    </style> -->
      <link rel="stylesheet" href="../estilo.css">
 </head>
 

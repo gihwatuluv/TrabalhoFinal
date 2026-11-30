@@ -20,7 +20,7 @@ require_once "verifica.php";
         Nome: <br>
         <input type="text" name="nome"> <br><br>
 
-        <input type="submit" value="Pesquisar">
+        <input type="submit" value="Pesquisar" class="botao_logar">
 
     </form>
 

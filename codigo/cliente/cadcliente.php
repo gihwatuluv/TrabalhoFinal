@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <h2>Cadastro de clientes</h2>
+    <h1>Cadastro de clientes</h1>
 
     <form action="salvarcliente.php" method="post" enctype="multipart/form-data">
 
@@ -26,7 +26,7 @@
         <input type="file" name="foto"> <br><br>
 
 
-        <input type="submit" value="Salvar">
+        <input type="submit" value="Salvar" class="botao_logar">
         
     </form>
 </body>

@@ -32,7 +32,7 @@ require_once "verifica.php";
 
     
 
-        <input type="submit" value="Salvar">
+        <input type="submit" value="Salvar" class="botao_logar">
 
     </form>  
 </body>

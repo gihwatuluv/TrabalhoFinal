@@ -2,7 +2,7 @@
 body {
     background-color: #cadffb;
     font-family: 'Segoe UI', Arial, sans-serif;
-    margin: 0;
+    text-align: center;
 }
 
 .index {
@@ -20,13 +20,7 @@ h1 {
     margin-bottom: 15px;
 }
 
-.botoes {
-    display: flex;
-    flex-direction: row;
-    
-}
-
-.botao_inicial {
+a {
     display: inline-block;
     background-color: #a0e5f7;
     color: black;
@@ -38,7 +32,7 @@ h1 {
     font-weight: bold;
 }
 
-.botao_inicial:hover {
+a:hover {
     background-color: #3e5f8a;
     color: white;
 }
@@ -90,4 +84,13 @@ input {
 .botao_voltar:hover {
     background-color: #6a9cde;
     color: white;
+}
+.veiculo {
+    display: inline-block;
+    text-align: left;
+}
+
+.veiculo input {
+    width: auto;
+    vertical-align: middle;
 }

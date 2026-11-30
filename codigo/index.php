@@ -12,9 +12,9 @@
  <div class="index">
     <h1>Aluguel de veiculos</h1>
  <div class="botoes">
-    <a href="../cliente/cliente.php" class="botao_inicial"> Sou Cliente</a>
+    <a href="../cliente/cliente.php"> Sou Cliente</a>
 
-    <a href="../funcionario/funcionario.php" class="botao_inicial">Sou funcionario</a>
+    <a href="../funcionario/funcionario.php" >Sou funcionario</a>
 </div>
 </div>
 

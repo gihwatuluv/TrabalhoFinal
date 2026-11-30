@@ -10,7 +10,7 @@ require_once "verifica.php";
      <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
-
+ <h1>Principal Funcionario</h1>
     <a href="../cliente/pesquisar.php">Pesquisar cliente</a>
     <br><br>
     

@@ -62,11 +62,11 @@ $veiculo = mysqli_fetch_array($resultado);
         value="<?php echo $veiculo['ano']; ?>">
         <br><br>
 
-        <input type="submit" value="Salvar alterações">
+        <input type="submit" value="Salvar alterações" class="botao_logar">
 
     </form>
 
-    <a href="listarveiculos.php">Início</a>
+    <a href="listarveiculos.php" class="botao_voltar">Início</a>
 
 </body>
 </html>

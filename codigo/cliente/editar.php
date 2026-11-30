@@ -60,11 +60,11 @@ $cliente = mysqli_fetch_array($resultado);
         <input type="file" name="foto" accept="image/*">
         <br><br>
 
-        <input type="submit" value="Salvar alterações">
+        <input type="submit" value="Salvar alterações" class="botao_logar">
 
     </form>
 
-    <a href="listarclientes.php">Início</a>
+    <a href="listarclientes.php" botao_voltar>Início</a>
 
 </body>
 </html>

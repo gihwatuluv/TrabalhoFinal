@@ -14,14 +14,15 @@ if (isset($_GET['erro']) && $_GET['erro'] == 'login') {
 </head>
 <body>
     <form action="verificar_funcionario.php" method="post">
+        <h1>Login Funcionario</h1>
         E-mail: <br>
         <input type="text" name="email"> <br>
         Senha: <br>
         <input type="text" name="senha"> <br>
 
-        <input type="submit" value="Logar">
+        <input type="submit" value="Logar" class="botao_logar">
     </form>
 
-    <a href="../cliente/cadcliente.php">Sou cliente.</a>
+    <a href="../cliente/cadcliente.php" class="botao_voltar">Sou cliente.</a>
 </body>
 </html>
