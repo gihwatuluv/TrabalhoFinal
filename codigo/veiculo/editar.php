@@ -26,6 +26,7 @@ $veiculo = mysqli_fetch_array($resultado);
 <head>
     <meta charset="UTF-8">
     <title>Editar veículo</title>
+     <link rel="stylesheet" href="../estilo.css">
 </head>
 
 <body>

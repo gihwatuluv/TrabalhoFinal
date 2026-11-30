@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Cadastro de clientes</title>
+     <link rel="stylesheet" href="../estilo.css">
 </head>
 
 <body>

@@ -46,6 +46,7 @@ while ($linha = mysqli_fetch_array($resultado)) {
     <meta charset="UTF-8">
     <title>Editar agendamento</title>
 </head>
+ <link rel="stylesheet" href="../estilo.css">
 
 <body>
 

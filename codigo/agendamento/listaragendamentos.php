@@ -25,6 +25,7 @@ require_once "../funcionario/verifica.php";
             margin: 10px;
         }
     </style>
+     <link rel="stylesheet" href="../estilo.css">
 </head>
 
 <body>

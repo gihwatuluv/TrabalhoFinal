@@ -13,7 +13,7 @@ $idcliente = $_SESSION['idcliente'];
 
 require_once "../conexao.php";
 
-$valor_veiculo = 100;
+$valor_veiculo = 1000;
 $quantidade_veiculos = count($veiculo);
 $valor = $valor_veiculo * $quantidade_veiculos * $periodo;
 

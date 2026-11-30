@@ -26,6 +26,7 @@ $cliente = mysqli_fetch_array($resultado);
 <head>
     <meta charset="UTF-8">
     <title>Editar cliente</title>
+     <link rel="stylesheet" href="../estilo.css">
 </head>
 
 <body>

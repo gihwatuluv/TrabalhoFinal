@@ -6,6 +6,7 @@ require_once "../funcionario/verifica.php";
 <html lang="pt-br">
 
 <head>
+     <link rel="stylesheet" href="../estilo.css">
     <meta charset="UTF-8">
     <title>Lista de clientes</title>
 

@@ -7,6 +7,7 @@ require_once "verifica.php";
 <head>
     <meta charset="UTF-8">
     <title>Área do Funcionário</title>
+     <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
 

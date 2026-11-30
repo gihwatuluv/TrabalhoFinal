@@ -9,6 +9,7 @@ require_once "verifica.php";
 <head>
     <meta charset="UTF-8">
     <title></title>
+     <link rel="stylesheet" href="../estilo.css">
 </head>
 
 <body>

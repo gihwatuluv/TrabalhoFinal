@@ -8,6 +8,7 @@ require_once "verifica.php";
 <head>
     <meta charset="UTF-8">
     <title>Cadastro de veículos</title>
+     <link rel="stylesheet" href="../estilo.css">
 </head>
 
 <body>
