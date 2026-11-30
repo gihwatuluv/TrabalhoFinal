@@ -1,3 +1,8 @@
+<?php
+require_once "verifica.php";
+?>
+
+
 <!DOCTYPE html>
 <html lang="pt-br">
 

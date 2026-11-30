@@ -1,3 +1,6 @@
+<?php
+require_once "verifica.php";
+?>
 
 <?php
 require_once "../conexao.php";

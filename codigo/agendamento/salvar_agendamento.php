@@ -1,5 +1,9 @@
 <?php
-session_start();
+require_once "verifica.php";
+?>
+
+<?php
+
 
 $dia_inicial = $_POST['inicio'];
 $dia_final = $_POST['final'];
