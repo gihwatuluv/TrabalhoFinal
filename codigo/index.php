@@ -6,6 +6,7 @@
     <title>Document</title>
 </head>
 <body>
+    <h1>Aluguel de veiculos</h1>
 
     <a href="../cliente/cliente.php" class="botao_inicial"> Sou Cliente</a> <br><br>
 

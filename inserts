@@ -1,21 +1,47 @@
-INSERT INTO cliente (idcliente, nome, fone, foto, endereco) VALUES
-(1, 'Ana Souza', '62991234567', 'ana.jpg', 'Rua das Flores, 120'),
-(2, 'Pedro Oliveira', '62992345678', 'pedro.jpg', 'Avenida Brasil, 250'),
-(3, 'Mariana Costa', '62993456789', 'mariana.jpg', 'Rua Goiás, 45'),
-(4, 'Lucas Santos', '62994567890', 'lucas.jpg', 'Avenida Central, 300'),
-(5, 'Beatriz Lima', '62995678901', 'beatriz.jpg', 'Rua das Palmeiras, 80');
-
-INSERT INTO veiculo (idveiculo, placa, modelo, cor, ano) VALUES
-(1, 'ABC1D23', 'Fiat Argo', 'Branco', 2022),
-(2, 'DEF4G56', 'Chevrolet Onix', 'Preto', 2023),
-(3, 'HIJ7K89', 'Hyundai HB20', 'Prata', 2021),
-(4, 'LMN1O23', 'Volkswagen Gol', 'Vermelho', 2020),
-(5, 'PQR4S56', 'Toyota Corolla', 'Cinza', 2024);
-
+USE ESSE COMO FUNCIONARIO
 use aluguel_veiculo;
 INSERT INTO funcionario (nome, email, senha)
-VALUES ('teste1', 'teste1@gmail', '$2y$10$EUCtbXazBL3xtO4r.YpImeM3KCCGwhPqmbD30KrNVYQEolFec.HQu'); senha 123
+VALUES ('teste1', 'teste1@gmail', '$2y$10$EUCtbXazBL3xtO4r.YpImeM3KCCGwhPqmbD30KrNVYQEolFec.HQu');
 SELECT * FROM aluguel_veiculo.funcionario;
+//senha 123
 
 
-$2y$10$C43pPCjlVp88mcFqoD.l5.7ek5Elj8bFPpfXjb9J/IeAbjKvjv8PW   senha abc
+INSERT INTO veiculo (placa, modelo, cor, ano)
+VALUES
+('ABC1D23', 'Fiat Uno', 'Branco', 2015),
+('DEF2E34', 'Volkswagen Gol', 'Preto', 2018),
+('GHI3F45', 'Chevrolet Onix', 'Prata', 2022),
+('JKL4G56', 'Hyundai HB20', 'Vermelho', 2023),
+('MNO5H67', 'Toyota Corolla', 'Branco', 2024),
+('PQR6I78', 'Fiat Strada', 'Cinza', 2021),
+('STU7J89', 'Renault Kwid', 'Azul', 2020),
+('VWX8K90', 'Jeep Renegade', 'Preto', 2025);
+
+EM CLIENTE E PRECISO FAZER MANUALMENTE DEVIDO A FOTO
+
+INSERT INTO agendamento (dia_inicial, dia_final, periodo, idcliente, valor)
+VALUES
+('2026-12-01', '2026-12-03', 2, 1, 200.00),
+('2026-12-05', '2026-12-08', 3, 2, 600.00),
+('2026-12-10', '2026-12-15', 5, 3, 500.00),
+('2026-12-16', '2026-12-20', 4, 4, 800.00),
+('2026-12-21', '2026-12-23', 2, 5, 200.00),
+('2026-12-25', '2026-12-30', 5, 6, 1500.00);
+
+INSERT INTO agendamento_veiculo (idagendamento, idveiculo)
+VALUES
+(1, 1),
+
+(2, 2),
+(2, 3),
+
+(3, 4),
+
+(4, 5),
+(4, 6),
+
+(5, 7),
+
+(6, 1),
+(6, 2),
+(6, 8);
