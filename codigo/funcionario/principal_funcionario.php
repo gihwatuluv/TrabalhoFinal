@@ -18,7 +18,8 @@ require_once "verifica.php";
     <br><br>
     
     <a href="../cliente/pesquisar.php">Pesquisar cliente</a>
-
+    <br><br>
+    <a href="../agendamento/listaragendamentos.php">Listar os Agendamentos</a>
 
 </body>
 </html>
