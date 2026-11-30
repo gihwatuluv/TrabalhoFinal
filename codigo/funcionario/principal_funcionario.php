@@ -10,16 +10,20 @@ require_once "verifica.php";
 </head>
 <body>
 
-
+    <a href="../cliente/pesquisar.php">Pesquisar cliente</a>
+    <br><br>
+    
     <a href="../veiculo/cadveiculo.php">Cadastro de Veículos</a>
     <br><br>
 
     <a href="../veiculo/listarveiculos.php">Listar Veículos</a>
     <br><br>
     
-    <a href="../cliente/pesquisar.php">Pesquisar cliente</a>
-    <br><br>
     <a href="../agendamento/listaragendamentos.php">Listar os Agendamentos</a>
+    <br><br>
+
+    <a href="../cliente/listarcliente.php">Listar os clientes</a>
+    <br><br>
 
 </body>
 </html>
