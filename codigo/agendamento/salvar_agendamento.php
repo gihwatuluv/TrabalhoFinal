@@ -45,5 +45,24 @@ foreach ($veiculo as $v) {
     mysqli_stmt_execute($comando);
 }
 
-echo "Agendamento realizado com sucesso!";
-?>
+?> 
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Agendamento confirmado</title>
+    <link rel="stylesheet" href="../estilo.css">
+</head>
+
+<body>
+
+    <h2>Agendamento realizado com sucesso!</h2>
+
+    <a href="../cliente/principal_cliente.php" class="botao_voltar">
+        Voltar
+    </a>
+
+</body>
+</html>

@@ -77,7 +77,8 @@ while ($linha = mysqli_fetch_array($resultado)) {
 
         Veiculos:
         <br>
-
+        
+        <div class="veiculo">
         <?php
         $sql = "SELECT * FROM veiculo";
 
