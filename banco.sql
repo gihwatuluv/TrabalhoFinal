@@ -104,3 +104,39 @@ ENGINE = InnoDB;
 SET SQL_MODE=@OLD_SQL_MODE;
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
+
+-- senha de todos os clientes e funcionario 123
+USE aluguel_veiculo;
+
+-- CLIENTES
+INSERT INTO cliente (nome, email, senha, foto) VALUES
+('Ana Silva', 'ana@gmail.com', '$2y$10$EUCtbXazBL3xtO4r.YpImeM3KCCGwhPqmbD30KrNVYQEolFec.HQu', 'ana.jpg'),
+('Pedro Santos', 'pedro@gmail.com', '$2y$10$EUCtbXazBL3xtO4r.YpImeM3KCCGwhPqmbD30KrNVYQEolFec.HQu', 'pedro.jpg'),
+('Maria Oliveira', 'maria@gmail.com', '$2y$10$EUCtbXazBL3xtO4r.YpImeM3KCCGwhPqmbD30KrNVYQEolFec.HQu', 'maria.jpg');
+
+-- FUNCIONARIOS
+INSERT INTO funcionario (nome, email, senha) VALUES
+('João Ferreira', 'joao@empresa.com', '$2y$10$EUCtbXazBL3xtO4r.YpImeM3KCCGwhPqmbD30KrNVYQEolFec.HQu'),
+('Carla Souza', 'carla@empresa.com', '$2y$10$EUCtbXazBL3xtO4r.YpImeM3KCCGwhPqmbD30KrNVYQEolFec.HQu');
+
+-- VEICULOS
+INSERT INTO veiculo (placa, modelo, cor, ano) VALUES
+('ABC1D23', 'Onix', 'Branco', 2022),
+('DEF4G56', 'HB20', 'Prata', 2023),
+('GHI7J89', 'Civic', 'Preto', 2021),
+('JKL1M23', 'Corolla', 'Cinza', 2024),
+('NOP4Q56', 'Argo', 'Vermelho', 2022);
+
+-- AGENDAMENTOS
+INSERT INTO agendamento (dia_inicial, dia_final, periodo, idcliente, valor) VALUES
+('2026-12-05', '2026-12-08', 3, 1, 3000.00),
+('2026-12-10', '2026-12-15', 5, 2, 5000.00),
+('2026-12-18', '2026-12-20', 2, 3, 4000.00);
+
+-- AGENDAMENTO_VEICULO
+INSERT INTO agendamento_veiculo (idagendamento, idveiculo) VALUES
+(1, 1),
+(1, 2),
+(2, 3),
+(3, 4),
+(3, 5);
